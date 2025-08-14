@@ -1,4 +1,4 @@
-const GEMINI_API_KEY = 'AIzaSyCw6efW_iRlepoqSVPzqmTizisuO8JEP_4';
+const GEMINI_API_KEY = '';
 
 async function connectToGemini(prompt) {
     try {
@@ -419,3 +419,4 @@ function updateOnlineUsers(users) {
         container.appendChild(userDiv);
     });
 }
+
